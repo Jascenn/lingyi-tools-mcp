@@ -24,7 +24,7 @@ Remote (Streamable HTTP, recommended — requires the deployment step to be done
 {
   "mcpServers": {
     "lingyi-tools": {
-      "url": "https://lingyi-tools-mcp.vercel.app/api/mcp"
+      "url": "https://mcp.lingyi.tools/api/mcp"
     }
   }
 }
